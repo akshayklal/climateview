@@ -8,6 +8,9 @@ from climateview.ai.summarizer import (
     generate_analysis_response,
 )
 
+import logging
+
+logger = logging.getLogger(__name__)
 
 _AI_INSIGHTS_CONTENT_VERSION = 8
 
@@ -180,4 +183,5 @@ def render_ai_insights(
             st.rerun()
 
         except AIGenerationError:
+            logger.exception("AI Insights generation failed")
             insight_placeholder.info(error_text)

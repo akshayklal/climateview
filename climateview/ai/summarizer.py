@@ -11,7 +11,7 @@ from climateview.statistics.models import AnalysisResult
 from .prompt_builder import build_ai_request
 
 
-DEFAULT_MODEL = "gpt-5-mini"
+DEFAULT_MODEL = "gpt-6-luna"
 DEFAULT_MAX_OUTPUT_TOKENS = 1000
 
 
